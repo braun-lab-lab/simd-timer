@@ -9,3 +9,5 @@ fn trim_newlines(s: &str) -> &str { s.trim_end_matches(['\r', '\n']) }
 fn is_flag(s: &str) -> bool { s.starts_with('-') }
 #[allow(dead_code)]
 const APP_TIMEOUT_MS_5: usize = 368;
+#[allow(dead_code)]
+const APP_TIMEOUT_MS_5: usize = 368;
